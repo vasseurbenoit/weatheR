@@ -10,6 +10,7 @@ coverage](https://codecov.io/gh/vasseurbenoit/weatheR/branch/main/graph/badge.sv
 [![CRAN
 status](https://www.r-pkg.org/badges/version/weatheR)](https://CRAN.R-project.org/package=weatheR)
 [![R-CMD-check](https://github.com/vasseurbenoit/weatheR/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/vasseurbenoit/weatheR/actions/workflows/R-CMD-check.yaml)
+[![pkgdown.yaml](https://github.com/vasseurbenoit/weatheR/actions/workflows/pkgdown.yaml/badge.svg)](https://github.com/vasseurbenoit/weatheR/actions/workflows/pkgdown.yaml)
 
 <!-- badges: end -->
 
@@ -79,12 +80,12 @@ c_ombrothermic_diagram(data = weather_blue_grass_airport,
 #>  2 Apr   112.  "Minimum air\ntemperature (°C)"   7.4
 #>  3 Apr   112.  "Maximum air\ntemperature (°C)"  22.6
 #>  4 Apr   112.  "Number of\nfreezing day"         0  
-#>  5 Aug    94.2 "Average air\ntemperature (°C)"  24.2
-#>  6 Aug    94.2 "Minimum air\ntemperature (°C)"  18.5
-#>  7 Aug    94.2 "Maximum air\ntemperature (°C)"  33.3
-#>  8 Aug    94.2 "Number of\nfreezing day"         0  
-#>  9 Dec   108.  "Average air\ntemperature (°C)"   3.1
-#> 10 Dec   108.  "Minimum air\ntemperature (°C)"  -1.3
+#>  5 Aug    94.3 "Average air\ntemperature (°C)"  24.2
+#>  6 Aug    94.3 "Minimum air\ntemperature (°C)"  18.5
+#>  7 Aug    94.3 "Maximum air\ntemperature (°C)"  33.3
+#>  8 Aug    94.3 "Number of\nfreezing day"         0  
+#>  9 Dec   112.  "Average air\ntemperature (°C)"   3.1
+#> 10 Dec   112.  "Minimum air\ntemperature (°C)"  -1.2
 #> # ℹ 38 more rows
 #> 
 #> $diagram
