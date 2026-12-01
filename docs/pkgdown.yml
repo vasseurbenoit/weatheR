@@ -1,0 +1,8 @@
+pandoc: 3.6.3
+pkgdown: 2.2.1
+pkgdown_sha: ~
+articles:
+  climate: climate.html
+  evapotranspiration: evapotranspiration.html
+  temperature: temperature.html
+last_built: 2026-12-01T10:16Z
