@@ -5,6 +5,7 @@
 
 <!-- badges: start -->
 
+[![pkgdown.yaml](https://github.com/vasseurbenoit/weatheR/actions/workflows/pkgdown.yaml/badge.svg)](https://github.com/vasseurbenoit/weatheR/actions/workflows/pkgdown.yaml)
 [![R-CMD-check.yaml](https://github.com/vasseurbenoit/weatheR/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/vasseurbenoit/weatheR/actions/workflows/R-CMD-check.yaml)
 [![Codecov test
 coverage](https://codecov.io/gh/vasseurbenoit/weatheR/graph/badge.svg)](https://app.codecov.io/gh/vasseurbenoit/weatheR)
