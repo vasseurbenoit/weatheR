@@ -5,10 +5,6 @@
 
 <!-- badges: start -->
 
-[![Codecov test
-coverage](https://codecov.io/gh/vasseurbenoit/weatheR/branch/main/graph/badge.svg)](https://app.codecov.io/gh/vasseurbenoit/weatheR?branch=main)
-[![CRAN
-status](https://www.r-pkg.org/badges/version/weatheR)](https://CRAN.R-project.org/package=weatheR)
 [![R-CMD-check.yaml](https://github.com/vasseurbenoit/weatheR/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/vasseurbenoit/weatheR/actions/workflows/R-CMD-check.yaml)
 [![Codecov test
 coverage](https://codecov.io/gh/vasseurbenoit/weatheR/graph/badge.svg)](https://app.codecov.io/gh/vasseurbenoit/weatheR)
